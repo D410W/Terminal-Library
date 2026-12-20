@@ -21,7 +21,7 @@ This library started with modern features in mind, focusing mainly on Kitty supp
 
 ## Compiling examples
 
-bash```
+```bash
 gcc nob.c -o nob
 
 ./nob
