@@ -19,7 +19,7 @@ This library started with modern features in mind, focusing mainly on Kitty supp
 1. Input uses Kitty keyboard protocol (won't work on all terminal emulators).
 2. Color selection uses 24-bit format (also won't work on all terminal emulators)
 
-## Compiling examples
+## Compiling games
 
 ```bash
 gcc nob.c -o nob

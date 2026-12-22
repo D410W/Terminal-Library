@@ -7,10 +7,10 @@ void make_folders(void) {
   nob_cmd_run(&cmd);
 }
 
-int build_example(char* name) {
+int build_game(char* name) {
   Nob_Cmd cmd = {0};
   char binary_path[255] = "build/";
-  char source_path[255] = "src/examples/";
+  char source_path[255] = "src/games/";
   
   strcat(binary_path, name);
   strcat(source_path, name);
@@ -30,16 +30,16 @@ int main(int argc, char **argv){
 
   make_folders();
   
-  char* examples[] = {
+  char* games[] = {
     "roguelike",
     "tetris",
   };
-  size_t num_examples = sizeof(examples) / sizeof(examples[0]);
+  size_t num_games = sizeof(games) / sizeof(games[0]);
   
   int return_val = 0;
 
-  for (size_t i = 0; i < num_examples; ++i) {
-    return_val = return_val + build_example(examples[i]);
+  for (size_t i = 0; i < num_games; ++i) {
+    return_val = return_val + build_game(games[i]);
   }
 
   if (return_val != 0) return 1;
